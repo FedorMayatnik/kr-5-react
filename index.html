@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<head>
+    <link rel="stylesheet" href="css/custom.css">
+    <link href="css/bootstrap/bootstrap.min.css" rel="stylesheet">
+    <script src="js/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js" defer></script>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <title>
+    Товар и точка
+    </title>
+</head>
+<body class="bg-light"> 
+    <main> 
+        <section class="bg-dark p-3 text-white fs-3 fw-bold mb-3 d-flex sticky-top">
+                <div class="container col-6">
+                    <h1>Товар и точка</h1>
+                </div>
+                <ul class="nav-list list-unstyled col-6 align-items-center">
+                        <li><a href="index.html" class="nav_link current">Главная</a></li>
+                        <li><a href="catalog.html" class="nav_link">Каталог</a></li>
+                        <li><a href="contacts.html" class="nav_link">Контакты</a></li>
+                        <li><a href="about.html" class="nav_link">О нас</a></li>
+                </ul>
+        </section>
+
+        <div class="container">
+        <section class="card p-5 text-black fs-5 mb-3 shadow-sm">
+            <h2 class="text-dark">Наши преимущества</h2>
+            <p><strong>Только отечественные бренды</strong> — отбираем лучшие товары от проверенных российских производителей.</p>
+            <p><strong>Честные цены без посредников</strong> — работаем напрямую с фабриками и локальными мастерскими.</p>
+            <p><strong>Бережная доставка на дом</strong> — надёжно упакуем каждый заказ и быстро привезём прямо до двери.</p>
+            <p><strong>Контроль качества</strong> — трепетно относимся к каждой позиции и проверяем товар перед отправкой.</p>
+        </section>
+        </div>
+
+                <div class="container mb-4">
+            <div class="row g-4 fs-4">
+                <p class="text-center fw-bold border-bottom pb-2">Популярные продукты</p>
+                <div class="col-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="images/popular_1.jpg" style="max-height: 200px; width: 100%; object-fit: cover;">
+                        <div class="card-body">
+                        <p>Пианино деревянное</p>
+                            <button type="button" class="btn btn-outline-dark" 
+                                    data-bs-toggle="modal" 
+                                    data-bs-target="#pop-1">
+                            Подробнее
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="images/popular_2.jpg" style="max-height: 200px; width: 100%; object-fit: cover;">
+                        <div class="card-body">
+                        <p>Пианино чёрное</p>
+                        <button type="button" class="btn btn-outline-dark" 
+                                    data-bs-toggle="modal" 
+                                    data-bs-target="#pop-2">
+                            Подробнее
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="images/royale_2.webp" style="max-height: 200px; width: 100%; object-fit: cover;">
+                        <div class="card-body">
+                        <p>Рояль белый</p>
+                        <button type="button" class="btn btn-outline-dark" 
+                                    data-bs-toggle="modal" 
+                                    data-bs-target="#pop-3">
+                            Подробнее
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="container my-5">
+  
+        <h2 class="text-center mb-5 border-bottom pb-2">Отзывы покупателей</h2>
+
+        <div class="d-flex flex-column gap-4">
+
+            <div class="border rounded-pill p-4 px-5 shadow-sm bg-white">
+            <div class="d-flex justify-content-between mb-2">
+                <h5 class="mb-1 fw-bold text-dark">Анна Смирнова</h5>
+                <div class="text-warning fs-5">★★★★★</div>
+            </div>
+            <small class="text-muted">12 октября 2023</small>
+            <p class="mb-0 text-secondary">
+                Покупала пианино для сестры. Очень довольны! Звук потрясающий, доставка быстрая, грузчики аккуратные. Спасибо магазину!
+            </p>
+            </div>
+
+            <div class="border rounded-pill p-4 px-5 shadow-sm bg-white">
+            <div class="d-flex justify-content-between mb-2">
+                <h5 class="mb-1 fw-bold text-dark">Дмитрий Петров</h5>
+                <div class="text-warning fs-5">★★★★★</div>
+            </div>
+            <small class="text-muted">5 ноября 2023</small>
+            <p class="mb-0 text-secondary">
+                Заказывал черный рояль. Качество сборки на высоте, механика отзывчивая. Отдельное спасибо менеджеру за помощь в выборе.
+            </p>
+            </div>
+
+            <div class="border rounded-pill p-4 px-5 shadow-sm bg-white">
+            <div class="d-flex justify-content-between mb-2">
+                <h5 class="mb-1 fw-bold text-dark">Елена Иванова</h5>
+                <div class="text-warning fs-5">★★★★★</div>
+            </div>
+            <small class="text-muted">20 ноября 2023</small>
+            <p class="mb-0 text-secondary">
+                Прекрасный инструмент. Заказывала цифровое фортепиано, привезли на следующий день. Очень вежливые сотрудники.
+            </p>
+            </div>
+
+        </div>
+        </section>
+
+        <section class="container my-5">
+            <h2 class="text-center mb-5 border-bottom pb-2">Частозадаваемые вопросы</h2>
+            <div class="d-flex gap-4">
+                <div class="col-4">
+                    <div class="card shadow-sm p-4">
+                        <strong>Нужно ли будет отдельно заказывать грузчиков?</strong>
+                        Нет, не надо! Наш магазин сам всё оформит!
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="card shadow-sm p-4">
+                        <strong>Планируется ли расширение ассортимента товаров?</strong>
+                        Да! В будущем мы планируем продавать духовые инструменты, ударные и многое другое!
+                        
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="card shadow-sm p-4">
+                        <strong>Как я могу оформить возврат?</strong>
+                        Позвоните по номеру +7 999 999 99 99 (наша служба поддержки). Назовите номер заказа и что хотите оформить возврат. Оператор подскажет, что делать далее по ситуации.
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main> 
+    <footer>
+
+    </footer> 
+    <a class="btn btn-primary scroll_button rounded-circle" href="#top">^</a>
+
+    <div class="modal fade" id="pop-1" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content rounded-4">
+        
+        <div class="modal-header">
+            <h5 class="modal-title fs-4 fw-bold">Деревянное пианино</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+
+        <div class="modal-body p-4">
+            <div class="row">
+            <div class="col-md-6 mb-3">
+                <img src="images/popular_1.jpg" class="img-fluid rounded-3 shadow-sm w-100" style="max-height: 350px; object-fit: cover;" alt="Рояль чёрный">
+            </div>
+
+            <div class="col-md-6">
+                <h3 class="fs-3 fw-bold mb-3">1,9 млн. руб.</h3>
+                <p class="text-secondary mb-4">
+                Роскошный концертный рояль с глубоким, объемным звучанием и идеально отзывчивой механикой. Безупречный выбор для профессиональных пианистов и ценителей классического звука. Отличается элегантным дизайном, кристально чистым звуком и долговечностью сборки.
+                </p>
+                <ul class="list-unstyled mb-0">
+                <li class="mb-2"><strong class="text-dark">Размер:</strong> 178 × 150 см</li>
+                <li class="mb-2"><strong class="text-dark">Дека:</strong> Цельная ель</li>
+                </ul>
+            </div>
+            </div>
+        </div>
+
+        <div class="modal-footer bg-light rounded-bottom-4">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Закрыть</button>
+            <button type="button" class="btn btn-primary px-4" disabled>Добавить в корзину</button>
+            <button class="btn btn-primary mt-2" id="open-order-dialog" data-product="Пинано деревянное">
+            Заказать
+            </button>
+        </div>
+
+        </div>
+    </div>
+    </div>
+
+    <div class="modal fade" id="pop-2" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content rounded-4">
+        <div class="modal-header">
+            <h5 class="modal-title fs-4 fw-bold">Пианино чёрное</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body p-4">
+            <div class="row">
+            <div class="col-md-6 mb-3">
+                <img src="images/popular_2.jpg" class="img-fluid rounded-3 shadow-sm w-100" style="max-height: 350px; object-fit: cover;" alt="Пианино чёрное">
+            </div>
+            <div class="col-md-6">
+                <h3 class="fs-3 fw-bold mb-3">500 тыс. руб.</h3>
+                <p class="text-secondary mb-4">
+                Классическое акустическое пианино с ярким и чистым звуком. Отличный выбор для домашнего музицирования и обучения. Компактные размеры позволяют удобно разместить инструмент даже в небольшой комнате.
+                </p>
+                <ul class="list-unstyled mb-0">
+                <li class="mb-2"><strong class="text-dark">Цвет:</strong> Чёрный глянец</li>
+                <li class="mb-2"><strong class="text-dark">Размер:</strong> 150 × 60 см</li>
+                <li class="mb-2"><strong class="text-dark">Дека:</strong> Многослойная ель</li>
+                </ul>
+            </div>
+            </div>
+        </div>
+        <div class="modal-footer bg-light rounded-bottom-4">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Закрыть</button>
+            <button type="button" class="btn btn-primary px-4 disabled">Добавить в корзину</button>
+            <button class="btn btn-primary mt-2" id="open-order-dialog" data-product="Пианино чёрное">
+            Заказать
+            </button>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <div class="modal fade" id="pop-3" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content rounded-4">
+        <div class="modal-header">
+            <h5 class="modal-title fs-4 fw-bold">Рояль белый</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body p-4">
+            <div class="row">
+            <div class="col-md-6 mb-3">
+                <img src="images/royale_2.webp" class="img-fluid rounded-3 shadow-sm w-100" style="max-height: 350px; object-fit: cover;" alt="Рояль белый">
+            </div>
+            <div class="col-md-6">
+                <h3 class="fs-3 fw-bold mb-3">1,9 млн. руб.</h3>
+                <p class="text-secondary mb-4">
+                Элегантный белый рояль, который станет жемчужиной любого интерьера. Обладает мощным, насыщенным звуком и превосходной механикой. Идеально подходит для концертных залов и ценителей прекрасного.
+                </p>
+                <ul class="list-unstyled mb-0">
+                <li class="mb-2"><strong class="text-dark">Цвет:</strong> Белый глянец</li>
+                <li class="mb-2"><strong class="text-dark">Размер:</strong> 178 × 150 см</li>
+                <li class="mb-2"><strong class="text-dark">Дека:</strong> Цельная ель</li>
+                </ul>
+            </div>
+            </div>
+        </div>
+        <div class="modal-footer bg-light rounded-bottom-4">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Закрыть</button>
+            <button type="button" class="btn btn-primary px-4 disabled">Добавить в корзину</button>
+            <button class="btn btn-primary mt-2" id="open-order-dialog" data-product="Рояль белый">
+            Заказать
+            </button>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <!--ЗАЯВКА-->
+    <dialog class="order-dialog" id="order-dialog">
+    <h2 id="order-dialog-title" class="mb-3">Оформление заявки</h2>
+    
+    <form class="order-form" id="order-form" action="#" method="post" novalidate>
+        
+        <input id="selected-product-input" name="selected-product">
+
+        <div class="mb-3 mt-3">
+        <label for="order-name" class="form-label">Имя</label>
+        <input type="text" class="form-control" id="order-name" name="name" placeholder="Введите ваше имя" minlength="2" autocomplete="given-name" required>
+        </div>
+
+        <div class="mb-3">
+        <label for="order-email" class="form-label">E-mail</label>
+        <input type="email" class="form-control" id="order-email" name="email" placeholder="example@mail.ru" autocomplete="email" required>
+        </div>
+
+        <div class="mb-3">
+        <label for="order-phone" class="form-label">Телефон</label>
+        <input type="tel" class="form-control" id="order-phone" name="phone" inputmode="tel" placeholder="+7 (900) 000-00-00" pattern="^\+7 \(\d{3}\) \d{3}-\d{2}-\d{2}$" required>
+        <small class="text-muted">Формат: +7 (***) **-**-**</small>
+        </div>
+
+        <div class="mb-3">
+        <label for="order-date" class="form-label">Дата связи</label>
+        <input type="date" class="form-control" id="order-date" name="date">
+        </div>
+
+        <div class="mb-3">
+        <label for="order-topic" class="form-label">Тема заявки</label>
+        <select class="form-select" id="order-topic" name="topic" required>
+            <option value="">Выберите тему</option>
+            <option value="product">Заказ товара</option>
+            <option value="consultation">Консультация</option>
+            <option value="delivery">Доставка</option>
+        </select>
+        </div>
+
+        <div class="mb-3">
+        <label for="order-comment" class="form-label">Комментарий</label>
+        <textarea class="form-control" id="order-comment" name="comment" rows="4" placeholder="Укажите дополнительную информацию"></textarea>
+        </div>
+
+        <div class="form-check mb-4">
+        <input class="form-check-input" type="checkbox" id="order-agreement" name="agreement" required>
+        <label class="form-check-label" for="order-agreement">
+            Я согласен на обработку данных
+        </label>
+        </div>
+
+        <div class="d-flex gap-2 justify-content-end">
+        <button type="button" class="btn btn-outline-secondary" id="close-order-dialog">Закрыть</button>
+        <button type="submit" class="btn btn-primary">Отправить заявку</button>
+        </div>
+
+    </form>
+    <div id="success-message" class="mt-3" hidden>
+        <div class="alert alert-success text-center shadow" role="alert">
+        <h4 class="alert-heading">Успешно!</h4>
+        <p class="mb-0">Форма успешно отправлена!</p>
+        </div>
+    </div>
+    </dialog>
+
+</body> 
