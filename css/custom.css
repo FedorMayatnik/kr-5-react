@@ -2,13 +2,6 @@
     --br: 40px;
 }
 
-.hero {
-    background-image: url("../images/image.png");
-    background-size: cover;
-    text-align: center;
-    height: 200px;
-}
-
 .nav_link {
     color: #ffffff;
     text-decoration: none;
@@ -67,4 +60,3 @@
     width: 100%; 
     object-fit: cover;
 }
-
