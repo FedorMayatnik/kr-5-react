@@ -575,6 +575,135 @@ body.dark-theme #btn-night-shift-place .button-img {
     filter: invert(1);
 }
 
+/* --- Шапка --- */
+.site-header {
+    flex-wrap: wrap;
+    gap: 12px 16px;
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+}
+
+.site-header__brand {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.site-header__logo {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.site-header__toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    order: 2;
+}
+
+.site-header__nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 14px;
+    margin: 0;
+    padding: 0;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.site-header__nav--icons {
+    gap: 8px;
+    margin-left: auto;
+    order: 3;
+}
+
+.site-header__nav .nav_link {
+    white-space: nowrap;
+}
+
+/* --- Футер --- */
+.site-footer .footer-brand {
+    flex: 1 1 240px;
+}
+
+.footer-brand__logo {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    object-fit: cover;
+    background-color: #fff;
+    padding: 4px;
+    flex-shrink: 0;
+}
+
+.footer-col {
+    flex: 1 1 200px;
+    min-width: 0;
+}
+
+.footer-copy {
+    margin-top: 2rem;
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.25) !important;
+}
+
+.footer-copy p {
+    margin: 0;
+    font-size: 0.9rem;
+    opacity: 0.85;
+}
+
+/* --- Мобильная адаптация --- */
+@media (max-width: 767.98px) {
+    .site-header {
+        padding: 0.75rem !important;
+    }
+
+    .site-header__brand {
+        flex: 1 1 100%;
+        order: 1;
+    }
+
+    .site-header__nav--text {
+        font-size: 0.9rem;
+        gap: 8px 12px;
+    }
+
+    .site-header__toggle {
+        order: 2;
+        margin-left: auto;
+    }
+
+    .site-header__nav--icons {
+        order: 3;
+        margin-left: 0;
+        font-size: 1.25rem;
+    }
+
+    .site-footer {
+        text-align: left;
+    }
+
+    .footer-col {
+        flex: 1 1 100%;
+    }
+
+    .footer-brand {
+        flex-direction: column;
+        align-items: flex-start !important;
+    }
+
+    .scroll_button {
+        bottom: 20px;
+        right: 20px;
+        transform: scale(0.9);
+    }
+}
+
 
 body,
 .card,
