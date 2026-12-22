@@ -79,3 +79,19 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 });
+
+document.addEventListener('click', (e) => {
+  const orderBtn = e.target.closest('#open-order-dialog, [data-order]');
+  if (!orderBtn) return;
+
+  const dialog = document.getElementById('order-dialog');
+  const productInput = document.getElementById('selected-product-input');
+
+  if (productInput) {
+    productInput.value = orderBtn.dataset.product || '';
+  }
+
+  if (dialog) {
+    dialog.showModal();
+  }
+});

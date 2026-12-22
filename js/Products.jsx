@@ -163,6 +163,7 @@ function ProductModal({ product, onClose, isFavorite, onToggleFavorite }) {
             <button
               type="button"
               className="btn btn-primary mt-2"
+              id="open-order-dialog"
               data-product={product.title}
             >
               Заказать
