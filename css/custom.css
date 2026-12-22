@@ -245,10 +245,6 @@ body.dark-theme .cart-toast {
     font-weight: 500;
 }
 
-.site-header__nav .nav_link {
-    white-space: nowrap;
-}
-
 .compare-table {
     border-color: #dee2e6;
 }
@@ -620,11 +616,6 @@ body.dark-theme #btn-night-shift-place .button-img {
     margin-left: auto;
     order: 3;
 }
-
-.site-header__nav .nav_link {
-    white-space: nowrap;
-}
-
 /* --- Футер --- */
 .site-footer .footer-brand {
     flex: 1 1 240px;
@@ -643,16 +634,18 @@ body.dark-theme #btn-night-shift-place .button-img {
 .footer-row {
     display: flex;
     flex-direction: row;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     justify-content: space-between;
     gap: 24px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 8px;
 }
 
 .footer-row > * {
-    flex: 1 1 220px;
-    min-width: 0;
+    flex: 0 0 auto;
+    min-width: 220px;
 }
-
 @media (min-width: 992px) {
     .footer-row {
         flex-wrap: nowrap;
