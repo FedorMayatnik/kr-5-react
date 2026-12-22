@@ -706,11 +706,6 @@ body.dark-theme #btn-night-shift-place .button-img {
         flex: 1 1 100%;
     }
 
-    .footer-brand {
-        flex-direction: column;
-        align-items: flex-start !important;
-    }
-
     .scroll_button {
         bottom: 20px;
         right: 20px;

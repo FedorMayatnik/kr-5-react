@@ -43,7 +43,7 @@ document.addEventListener('DOMContentLoaded', () => {
               </div>
             </div>
 
-            <div class="">
+            <div class="footer-col">
               <h3 class="fs-5">Навигация</h3>
               <ul class="nav-list list-unstyled d-flex flex-column">
                 <li><a href="index.html" class="nav_link">Главная</a></li>
@@ -53,7 +53,7 @@ document.addEventListener('DOMContentLoaded', () => {
               </ul>
             </div>
 
-            <div class="">
+            <div class="footer-col">
               <h3 class="fs-5">Контакты</h3>
               <ul class="list-unstyled">
                 <li><strong>Местоположение: </strong><a>г. Москва, ул. Учебная, д. 1</a></li>
