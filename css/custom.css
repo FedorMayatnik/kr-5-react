@@ -524,6 +524,57 @@ body.dark-theme .chat-input::placeholder {
     background-color: #5a6268;
 }
 
+#btn-night-shift-place {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+}
+
+#btn-night-shift-place .btn {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: none;
+    background-color: #e9ecef;
+    transition: background-color 0.25s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#btn-night-shift-place .btn:hover {
+    background-color: #dfe3e8;
+    transform: scale(1.05);
+}
+
+#btn-night-shift-place .btn:active {
+    transform: scale(0.97);
+}
+
+#btn-night-shift-place .button-img {
+    max-height: 22px;
+    max-width: 22px;
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    display: block;
+}
+
+body.dark-theme #btn-night-shift-place .btn {
+    background-color: #2a2a2a;
+    box-shadow: 0 0 0 1px #3a3a3a inset;
+}
+
+body.dark-theme #btn-night-shift-place .btn:hover {
+    background-color: #353535;
+}
+
+body.dark-theme #btn-night-shift-place .button-img {
+    filter: invert(1);
+}
+
 
 body,
 .card,

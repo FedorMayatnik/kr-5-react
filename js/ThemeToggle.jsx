@@ -28,7 +28,7 @@ function ThemeToggle() {
 
   return (
     <button
-      className="btn btn-primary rounded-circle"
+      className="btn btn-primary"
       onClick={toggleTheme}
       aria-label={isDark ? 'Включить светлую тему' : 'Включить тёмную тему'}
       title={isDark ? 'Тёмная тема' : 'Светлая тема'}
