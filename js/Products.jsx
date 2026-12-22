@@ -2,7 +2,7 @@ const PRODUCTS = [
   {
     id: 'woodenPiano',
     title: 'Пианино деревянное',
-    modalTitle: 'Деревянный рояль',
+    modalTitle: 'Пианино деревянное «Ладога»',
     price: '1,9 млн. рублей',
     img: 'images/popular_1.jpg',
     desc: 'Эксклюзивный винтажный инструмент с богатой историей и теплым, бархатистым звучанием. Корпус из массива ценных пород дерева не только радует глаз благородной текстурой, но и обеспечивает превосходную акустику. Идеальный выбор для ценителей классики и коллекционеров.',
@@ -14,7 +14,7 @@ const PRODUCTS = [
   {
     id: 'blackPiano',
     title: 'Пианино чёрное',
-    modalTitle: 'Пианино чёрное',
+    modalTitle: 'Пианино чёрное «Север»',
     price: '500 тыс. рублей',
     img: 'images/popular_2.jpg',
     desc: 'Классическое акустическое пианино с ярким и чистым звуком. Отличный выбор для домашнего музицирования и обучения. Компактные размеры позволяют удобно разместить инструмент даже в небольшой комнате.',
@@ -27,7 +27,7 @@ const PRODUCTS = [
   {
     id: 'blackRoyale',
     title: 'Рояль чёрный',
-    modalTitle: 'Рояль чёрный',
+    modalTitle: 'Рояль чёрный «Волга»',
     price: '1 млн. рублей',
     img: 'images/royale_1.jpg',
     desc: 'Роскошный концертный рояль с глубоким, объемным звучанием и идеально отзывчивой механикой. Безупречный выбор для профессиональных пианистов и ценителей классического звука. Отличается элегантным дизайном, кристально чистым звуком и долговечностью сборки.',
@@ -39,8 +39,8 @@ const PRODUCTS = [
   },
   {
     id: 'whiteRoyale',
-    title: 'Акустический рояль Grace',
-    modalTitle: 'Рояль белый',
+    title: 'Акустический рояль «Белый»',
+    modalTitle: 'Акустический рояль «Белый»',
     price: '1,9 млн. рублей',
     img: 'images/royale_2.webp',
     desc: 'Элегантный белый рояль, который станет жемчужиной любого интерьера. Обладает мощным, насыщенным звуком и превосходной механикой. Идеально подходит для концертных залов и ценителей прекрасного.',
@@ -53,7 +53,7 @@ const PRODUCTS = [
   {
     id: 'synth',
     title: 'Синтезатор оранжевый',
-    modalTitle: 'Синтезатор оранжевый',
+    modalTitle: 'Синтезатор «Заря»',
     price: '6 390 ₽',
     img: 'images/sintez.jpg',
     desc: 'Компактный цифровой синтезатор для начинающих и опытных музыкантов. Включает в себя 61 клавишу, встроенные тембры и ритмы, а также режим обучения. Идеально подходит для создания музыки дома или в студии.',
@@ -65,8 +65,8 @@ const PRODUCTS = [
   },
   {
     id: 'synth2',
-    title: 'Синтезатор компании YAMAHA',
-    modalTitle: 'Yamaha MODX6',
+    title: 'Синтезатор «Ритм»',
+    modalTitle: 'Синтезатор «Ритм»',
     price: '20 000 ₽',
     img: 'images/synth2.webp',
     desc: 'Профессиональный цифровой синтезатор с 61 клавишей и расширенными возможностями звукорежиссуры. Оснащён большим сенсорным экраном, качественной механикой и богатой библиотекой тембров — от классических фортепиано до современных электронных звуков. Подходит для сцены, студии и обучения. Компактный корпус делает инструмент удобным для транспортировки.',
@@ -78,8 +78,8 @@ const PRODUCTS = [
   },
   {
     id: 'synth3',
-    title: 'Синтезатор компании YAMAHA с подставкой для нотного стана',
-    modalTitle: 'Yamaha PSR-E373',
+    title: 'Синтезатор «Мелодия» с подставкой для нотного стана',
+    modalTitle: 'Синтезатор «Мелодия»',
     price: '21 000 ₽',
     img: 'images/synth3.webp',
     desc: 'Портативный цифровой синтезатор с 61 динамической клавишей. Оснащён новым генератором звука, который обеспечивает чистое и детализированное звучание 622 тембров, включая реалистичные звуки струнных и духовых инструментов. Поддерживает функцию автоаккомпанемента на 205 стилей, режим обучения и подключение к компьютеру через USB. Отличный выбор для начинающих музыкантов и тех, кто хочет расширить свои навыки.',
@@ -91,8 +91,8 @@ const PRODUCTS = [
   },
   {
     id: 'synth4',
-    title: 'Синтезатор компании CASIO',
-    modalTitle: 'Casio CTK-691',
+    title: 'Синтезатор «Гармония»',
+    modalTitle: 'Синтезатор «Гармония»',
     price: '30 000 ₽',
     img: 'images/synth4.webp',
     desc: 'Портативный цифровой синтезатор с 61 полноразмерной чувствительной к нажатию клавиатурой. Оснащён богатой библиотекой из 566 предустановленных тембров, включая реалистичные звуки фортепиано, органа и ударных. Поддерживает 140 ритмов, функцию автоаккомпанемента и режим микшера для управления каждым MIDI-каналом. Отличный выбор для обучения, домашнего музицирования и создания собственных аранжировок.',
@@ -127,17 +127,35 @@ function ProductModal({ product, onClose, isFavorite, onToggleFavorite, onAddToC
   if (!product) return null;
 
   return (
-    <div className="modal fade show" style={{ display: 'block', background: 'rgba(0,0,0,0.5)' }}>
-      <div className="modal-dialog modal-lg modal-dialog-centered">
+    <div
+      className="modal fade show"
+      style={{ display: 'block', background: 'rgba(0,0,0,0.5)' }}
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="product-modal-title"
+    >
+      <div className="modal-dialog modal-lg modal-dialog-centered modal-fullscreen-sm-down">
         <div className="modal-content rounded-4">
           <div className="modal-header">
-            <h5 className="modal-title fs-4 fw-bold">{product.modalTitle}</h5>
-            <button type="button" className="btn-close" onClick={onClose} />
+            <h5 id="product-modal-title" className="modal-title fs-4 fw-bold">
+              {product.modalTitle}
+            </h5>
+            <button
+              type="button"
+              className="btn-close"
+              onClick={onClose}
+              aria-label="Закрыть окно товара"
+            />
           </div>
+
           <div className="modal-body p-4">
             <div className="row">
               <div className="col-md-6 mb-3">
-                <img src={product.img} className="img-fluid rounded-3 shadow-sm w-100" alt={product.modalTitle} />
+                <img
+                  src={product.img}
+                  className="img-fluid rounded-3 shadow-sm w-100"
+                  alt={product.modalTitle}
+                />
               </div>
               <div className="col-md-6">
                 <h3 className="fs-3 fw-bold mb-3">{product.price}</h3>
@@ -152,20 +170,33 @@ function ProductModal({ product, onClose, isFavorite, onToggleFavorite, onAddToC
               </div>
             </div>
           </div>
+
           <div className="modal-footer bg-light rounded-bottom-4">
-            <button type="button" className="btn btn-outline-secondary" onClick={onClose}>
+            <button
+              type="button"
+              className="btn btn-outline-secondary"
+              onClick={onClose}
+            >
               Закрыть
             </button>
+
             {onToggleFavorite && (
               <button
                 type="button"
                 className={`btn ${isFavorite ? 'btn-danger' : 'btn-outline-danger'}`}
                 onClick={() => onToggleFavorite(product)}
                 title={isFavorite ? 'Убрать из избранного' : 'Добавить в избранное'}
+                aria-label={
+                  isFavorite
+                    ? `Убрать «${product.title}» из избранного`
+                    : `Добавить «${product.title}» в избранное`
+                }
               >
-                {isFavorite ? '♥ В избранном' : '♡ В избранное'}
+                <span aria-hidden="true">{isFavorite ? '♥' : '♡'}</span>{' '}
+                {isFavorite ? 'В избранном' : 'В избранное'}
               </button>
             )}
+
             <button
               type="button"
               className="btn btn-primary px-4"
@@ -173,14 +204,17 @@ function ProductModal({ product, onClose, isFavorite, onToggleFavorite, onAddToC
                 if (!onAddToCart) return;
                 onAddToCart(product);
               }}
+              aria-label={`Добавить «${product.title}» в корзину`}
             >
               Добавить в корзину
             </button>
+
             <button
               type="button"
               className="btn btn-primary mt-2"
               id="open-order-dialog"
               data-product={product.title}
+              aria-label={`Заказать «${product.title}»`}
             >
               Заказать
             </button>
