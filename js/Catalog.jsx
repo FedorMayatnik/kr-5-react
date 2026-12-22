@@ -10,6 +10,23 @@ function Catalog() {
 
   const isFavorite = (id) => favorites.some((item) => item.id === id);
 
+  const addToCart = (product) => {
+    const cart = readCart();
+    const existing = cart.find((item) => item.id === product.id);
+    if (existing) {
+      existing.qty = (existing.qty || 1) + 1;
+    } else {
+      cart.push({
+        id: product.id,
+        title: product.title,
+        price: product.price,
+        img: product.img,
+        qty: 1,
+      });
+    }
+    localStorage.setItem(CART_KEY, JSON.stringify(cart));
+  };
+
   const toggleFavorite = (product) => {
     setFavorites((prev) => {
       const exists = prev.some((item) => item.id === product.id);
@@ -120,6 +137,7 @@ function Catalog() {
         onClose={() => setSelected(null)}
         isFavorite={selected ? isFavorite(selected.id) : false}
         onToggleFavorite={toggleFavorite}
+        onAddToCart={addToCart}
       />
     </>
   );

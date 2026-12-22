@@ -105,6 +105,7 @@ const PRODUCTS = [
 ];
 
 const FAVORITES_KEY = 'favorites';
+const CART_KEY = 'cart';
 
 function readFavorites() {
   try {
@@ -114,7 +115,15 @@ function readFavorites() {
   }
 }
 
-function ProductModal({ product, onClose, isFavorite, onToggleFavorite }) {
+function readCart() {
+  try {
+    return JSON.parse(localStorage.getItem(CART_KEY) || '[]');
+  } catch {
+    return [];
+  }
+}
+
+function ProductModal({ product, onClose, isFavorite, onToggleFavorite, onAddToCart }) {
   if (!product) return null;
 
   return (
@@ -157,7 +166,14 @@ function ProductModal({ product, onClose, isFavorite, onToggleFavorite }) {
                 {isFavorite ? '♥ В избранном' : '♡ В избранное'}
               </button>
             )}
-            <button type="button" className="btn btn-primary px-4">
+            <button
+              type="button"
+              className="btn btn-primary px-4"
+              onClick={() => {
+                if (!onAddToCart) return;
+                onAddToCart(product);
+              }}
+            >
               Добавить в корзину
             </button>
             <button

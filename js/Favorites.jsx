@@ -13,6 +13,23 @@ function Favorites() {
     if (selected?.id === id) setSelected(null);
   };
 
+  const addToCart = (product) => {
+    const cart = readCart();
+    const existing = cart.find((item) => item.id === product.id);
+    if (existing) {
+      existing.qty = (existing.qty || 1) + 1;
+    } else {
+      cart.push({
+        id: product.id,
+        title: product.title,
+        price: product.price,
+        img: product.img,
+        qty: 1,
+      });
+    }
+    localStorage.setItem(CART_KEY, JSON.stringify(cart));
+  };
+
   const isFavorite = (id) => items.some((item) => item.id === id);
 
   const toggleFavorite = (product) => {
@@ -88,6 +105,7 @@ function Favorites() {
         onClose={() => setSelected(null)}
         isFavorite={selected ? isFavorite(selected.id) : false}
         onToggleFavorite={toggleFavorite}
+        onAddToCart={addToCart}
       />
     </>
   );
