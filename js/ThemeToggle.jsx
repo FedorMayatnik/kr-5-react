@@ -31,7 +31,7 @@ function ThemeToggle() {
       className="btn btn-primary rounded-circle"
       onClick={toggleTheme}
       aria-label={isDark ? 'Включить светлую тему' : 'Включить тёмную тему'}
-      title={isDark ? 'Светлая тема' : 'Тёмная тема'}
+      title={isDark ? 'Тёмная тема' : 'Светлая тема'}
     >
       <img
         src={isDark ? 'images/night.png' : 'images/day.png'}

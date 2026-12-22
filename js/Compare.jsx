@@ -41,20 +41,19 @@ function Compare() {
   return (
     <>
       <div className="table-responsive">
-        <table className="table table-bordered align-middle">
+        <table className="table table-bordered align-top compare-table">
           <thead>
             <tr>
-              <th style={{ minWidth: '160px' }}>Характеристика</th>
+              <th className="compare-label">Характеристика</th>
               {items.map((item) => (
-                <th key={item.id} className="text-center">
+                <th key={item.id} className="text-center compare-head">
                   <img
                     src={item.img}
                     alt={item.title}
-                    className="img-fluid rounded-3 mb-2"
-                    style={{ maxHeight: '120px', objectFit: 'cover' }}
+                    className="img-fluid rounded-3 mb-2 compare-img"
                   />
-                  <div className="fw-bold">{item.title}</div>
-                  <div className="text-muted fs-6">{item.price}</div>
+                  <div className="fw-bold compare-title">{item.title}</div>
+                  <div className="compare-price">{item.price}</div>
                   <button
                     type="button"
                     className="btn btn-sm btn-outline-danger mt-2"
@@ -69,11 +68,11 @@ function Compare() {
           <tbody>
             {allSpecLabels.map((label) => (
               <tr key={label}>
-                <th>{label}</th>
+                <th className="compare-label">{label}</th>
                 {items.map((item) => {
                   const spec = item.specs.find(([l]) => l === label);
                   return (
-                    <td key={item.id} className="text-center">
+                    <td key={item.id} className="text-center compare-cell">
                       {spec ? spec[1] : '—'}
                     </td>
                   );
