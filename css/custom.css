@@ -640,9 +640,23 @@ body.dark-theme #btn-night-shift-place .button-img {
     flex-shrink: 0;
 }
 
-.footer-col {
-    flex: 1 1 200px;
+.footer-row {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.footer-row > * {
+    flex: 1 1 220px;
     min-width: 0;
+}
+
+@media (min-width: 992px) {
+    .footer-row {
+        flex-wrap: nowrap;
+    }
 }
 
 .footer-copy {
