@@ -1,3 +1,4 @@
+//формочка
 document.addEventListener('DOMContentLoaded', () => {
   
   const dialog = document.getElementById('order-dialog');
@@ -35,4 +36,5 @@ document.addEventListener('DOMContentLoaded', () => {
     form.reset();
   });
 
+  
 });

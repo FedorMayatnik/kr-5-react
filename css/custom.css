@@ -41,6 +41,12 @@
     right: 30px
 }
 
+.scroll_button {
+    position: fixed;
+    bottom: 30px; 
+    right: 30px
+}
+
 .product-card__image--fit {
     height: 200px; 
     object-fit: cover;
@@ -59,4 +65,8 @@
     max-height: 200px; 
     width: 100%; 
     object-fit: cover;
+}
+
+.button-img {
+    max-height: 35px; 
 }

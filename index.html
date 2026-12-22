@@ -1,6 +1,7 @@
 <!DOCTYPE html>
-<html data-theme="dark">
+<html>
 <head>
+    <meta charset="UTF-8">
     <link rel="stylesheet" href="css/custom.css">
     <link href="css/bootstrap/bootstrap.min.css" rel="stylesheet">
     <script src="js/bootstrap/bootstrap.bundle.min.js"></script>
@@ -8,16 +9,18 @@
     <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
     <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
     <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script type="text/babel" src="js/ThemeToggle.jsx"></script>
     <title>
     Товар и точка
     </title>
 </head>
-<body class="bg-light"> 
+<body class=""> 
     <main class=""> 
         <section class="bg-dark p-3 text-white fs-3 fw-bold mb-3 d-flex sticky-top">
                 <div class="container col-6">
                     <h1>Товар и точка</h1>
                 </div>
+                <div id="btn-night-shift-place"></div>
                 <ul class="nav-list list-unstyled col-6 align-items-center">
                         <li><a href="index.html" class="nav_link current">Главная</a></li>
                         <li><a href="catalog.html" class="nav_link">Каталог</a></li>
@@ -27,8 +30,8 @@
         </section>
 
         <div class="container">
-        <section class="card p-5 text-black fs-5 mb-3 shadow-sm">
-            <h2 class="text-dark">Наши преимущества</h2>
+        <section class="card   p-5 text-black fs-5 mb-3 shadow-sm">
+            <h2 class="">Наши преимущества</h2>
             <p><strong>Только отечественные бренды</strong> — отбираем лучшие товары от проверенных российских производителей.</p>
             <p><strong>Честные цены без посредников</strong> — работаем напрямую с фабриками и локальными мастерскими.</p>
             <p><strong>Бережная доставка на дом</strong> — надёжно упакуем каждый заказ и быстро привезём прямо до двери.</p>
@@ -38,11 +41,11 @@
 
                 <div class="container mb-4">
             <div class="row g-4 fs-4">
-                <p class="text-center fw-bold border-bottom pb-2">Популярные продукты</p>
+                <p class="text-center fw-bold border-bottom pb-2 ">Популярные продукты</p>
                 <div class="col-4">
                     <div class="card h-100 shadow-sm">
                         <img src="images/popular_1.jpg" class="popular-img">
-                        <div class="card-body">
+                        <div class="card-body  ">
                         <p>Пианино деревянное</p>
                             <button type="button" class="btn btn-outline-dark" 
                                     data-bs-toggle="modal" 
@@ -53,7 +56,7 @@
                     </div>
                 </div>
                 <div class="col-4">
-                    <div class="card h-100 shadow-sm">
+                    <div class="card h-100 shadow-sm  ">
                         <img src="images/popular_2.jpg" class="popular-img">
                         <div class="card-body">
                         <p>Пианино чёрное</p>
@@ -66,7 +69,7 @@
                     </div>
                 </div>
                 <div class="col-4">
-                    <div class="card h-100 shadow-sm">
+                    <div class="card h-100 shadow-sm  ">
                         <img src="images/royale_2.webp" class="popular-img">
                         <div class="card-body">
                         <p>Рояль белый</p>
@@ -83,39 +86,39 @@
 
         <section class="container my-5">
   
-        <h2 class="text-center mb-5 border-bottom pb-2">Отзывы покупателей</h2>
+        <h2 class="text-center mb-5 border-bottom pb-2 ">Отзывы покупателей</h2>
 
         <div class="d-flex flex-column gap-4">
 
-            <div class="border rounded-pill p-4 px-5 shadow-sm bg-white">
+            <div class="border rounded-pill p-4 px-5 shadow-sm  ">
             <div class="d-flex justify-content-between mb-2">
-                <h5 class="mb-1 fw-bold text-dark">Анна Смирнова</h5>
+                <h5 class="mb-1 fw-bold">Анна Смирнова</h5>
                 <div class="text-warning fs-5">★★★★★</div>
             </div>
             <small class="text-muted">12 октября 2023</small>
-            <p class="mb-0 text-secondary">
+            <p class="mb-0">
                 Покупала пианино для сестры. Очень довольны! Звук потрясающий, доставка быстрая, грузчики аккуратные. Спасибо магазину!
             </p>
             </div>
 
-            <div class="border rounded-pill p-4 px-5 shadow-sm bg-white">
+            <div class="border rounded-pill p-4 px-5 shadow-sm  ">
             <div class="d-flex justify-content-between mb-2">
-                <h5 class="mb-1 fw-bold text-dark">Дмитрий Петров</h5>
+                <h5 class="mb-1 fw-bold">Дмитрий Петров</h5>
                 <div class="text-warning fs-5">★★★★★</div>
             </div>
             <small class="text-muted">5 ноября 2023</small>
-            <p class="mb-0 text-secondary">
+            <p class="mb-0">
                 Заказывал черный рояль. Качество сборки на высоте, механика отзывчивая. Отдельное спасибо менеджеру за помощь в выборе.
             </p>
             </div>
 
-            <div class="border rounded-pill p-4 px-5 shadow-sm bg-white">
+            <div class="border rounded-pill p-4 px-5 shadow-sm  ">
             <div class="d-flex justify-content-between mb-2">
-                <h5 class="mb-1 fw-bold text-dark">Елена Иванова</h5>
+                <h5 class="mb-1 fw-bold">Елена Иванова</h5>
                 <div class="text-warning fs-5">★★★★★</div>
             </div>
-            <small class="text-muted">20 ноября 2023</small>
-            <p class="mb-0 text-secondary">
+            <small class="">20 ноября 2023</small>
+            <p class="mb-0">
                 Прекрасный инструмент. Заказывала цифровое фортепиано, привезли на следующий день. Очень вежливые сотрудники.
             </p>
             </div>
@@ -123,8 +126,8 @@
         </div>
         </section>
 
-        <section class="container my-5">
-            <h2 class="text-center mb-5 border-bottom pb-2">Частозадаваемые вопросы</h2>
+        <section class="container">
+            <h2 class="text-center mb-5 border-bottom pb-2 ">Частозадаваемые вопросы</h2>
             <div class="d-flex gap-4">
                 <div class="col-4">
                     <div class="card shadow-sm p-4">
@@ -149,7 +152,8 @@
         </section>
     </main> 
     <footer>
-        <section class="bg-dark p-5 text-white fs-10 mb-3 d-flex justify-content-between">
+            
+        <section class="bg-dark t- p-5 text-white fs-10 d-flex justify-content-between">
             <div class="">
                 <h3>Товар и точка</h3>
                 <p class="">Магазин отечественных товаров</p>
@@ -177,8 +181,8 @@
                     </ul>
             </div>
         </section>
+        <a class="btn btn-primary scroll_button rounded-circle" href="#top">^</a>
     </footer> 
-    <a class="btn btn-primary scroll_button rounded-circle" href="#top">^</a>
 
     <div class="modal fade" id="pop-1" tabindex="-1">
     <div class="modal-dialog modal-lg modal-dialog-centered">
