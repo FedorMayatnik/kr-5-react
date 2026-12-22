@@ -10,6 +10,8 @@
     <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
     <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
     <script type="text/babel" src="js/ThemeToggle.jsx"></script>
+    <script type="text/babel" src="js/products.jsx"></script>
+    <script type="text/babel" src="js/Popular.jsx"></script>
     <title>
     Товар и точка
     </title>
@@ -40,49 +42,9 @@
         </section>
         </div>
 
-                <div class="container mb-4">
-            <div class="row g-4 fs-4">
-                <p class="text-center fw-bold border-bottom pb-2 ">Популярные продукты</p>
-                <div class="col-4">
-                    <div class="card h-100 shadow-sm">
-                        <img src="images/popular_1.jpg" class="popular-img">
-                        <div class="card-body  ">
-                        <p>Пианино деревянное</p>
-                            <button type="button" class="btn btn-outline-dark" 
-                                    data-bs-toggle="modal" 
-                                    data-bs-target="#pop-1">
-                            Подробнее
-                            </button>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-4">
-                    <div class="card h-100 shadow-sm  ">
-                        <img src="images/popular_2.jpg" class="popular-img">
-                        <div class="card-body">
-                        <p>Пианино чёрное</p>
-                        <button type="button" class="btn btn-outline-dark" 
-                                    data-bs-toggle="modal" 
-                                    data-bs-target="#pop-2">
-                            Подробнее
-                            </button>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-4">
-                    <div class="card h-100 shadow-sm  ">
-                        <img src="images/royale_2.webp" class="popular-img">
-                        <div class="card-body">
-                        <p>Рояль белый</p>
-                        <button type="button" class="btn btn-outline-dark" 
-                                    data-bs-toggle="modal" 
-                                    data-bs-target="#pop-3">
-                            Подробнее
-                            </button>
-                        </div>
-                    </div>
-                </div>
-            </div>
+            <div class="container mb-4">
+            <div id="popular-root"></div>
+            
         </div>
 
         <section class="container my-5">

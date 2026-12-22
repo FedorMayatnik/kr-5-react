@@ -11,6 +11,8 @@
     <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
     <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
     <script type="text/babel" src="js/ThemeToggle.jsx"></script>
+    <script type="text/babel" src="js/products.jsx"></script>
+    <script type="text/babel" src="js/Favorites.jsx"></script>
 </head>
 <body>
     <main>
@@ -30,13 +32,7 @@
 
         <div class="container my-5">
             <h2 class="text-center mb-5 border-bottom pb-2">Избранное</h2>
-
-            <div id="favorites-empty" class="text-center py-5">
-                <p class="fs-4 mb-3">В избранном пока пусто</p>
-                <a href="catalog.html" class="btn btn-primary px-4">Перейти в каталог</a>
-            </div>
-
-            <div id="favorites-list" class="row g-4 fs-4" hidden></div>
+            <div id="favorites-root"></div>
         </div>
     </main>
 
