@@ -70,3 +70,142 @@
 .button-img {
     max-height: 35px; 
 }
+
+body.dark-theme {
+    background-color: #121212;
+    color: #e6e6e6;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.dark-theme .card,
+body.dark-theme .modal-content,
+body.dark-theme dialog.order-dialog {
+    background-color: #1e1e1e;
+    color: #e6e6e6;
+    border-color: #2f2f2f;
+}
+
+body.dark-theme section.bg-dark {
+    background-color: #0d0d0d !important;
+}
+
+body.dark-theme .text-black,
+body.dark-theme .text-dark,
+body.dark-theme h1,
+body.dark-theme h2,
+body.dark-theme h3,
+body.dark-theme h5,
+body.dark-theme strong {
+    color: #f1f1f1 !important;
+}
+
+body.dark-theme .text-muted,
+body.dark-theme .text-secondary {
+    color: #a0a0a0 !important;
+}
+
+body.dark-theme .modal-footer.bg-light {
+    background-color: #262626 !important;
+}
+
+body.dark-theme .btn-outline-dark {
+    color: #f1f1f1;
+    border-color: #f1f1f1;
+}
+body.dark-theme .btn-outline-dark:hover {
+    background-color: #f1f1f1;
+    color: #121212;
+}
+
+body.dark-theme .form-control,
+body.dark-theme .form-select {
+    background-color: #2a2a2a;
+    color: #e6e6e6;
+    border-color: #3a3a3a;
+}
+body.dark-theme .form-control::placeholder {
+    color: #888;
+}
+body.dark-theme .form-control:focus,
+body.dark-theme .form-select:focus {
+    background-color: #2a2a2a;
+    color: #e6e6e6;
+    border-color: #ffd500;
+    box-shadow: 0 0 0 0.25rem rgba(255, 213, 0, 0.25);
+}
+
+body.dark-theme .border {
+    border-color: #2f2f2f !important;
+}
+
+body.dark-theme .shadow-sm {
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.5) !important;
+}
+
+body.dark-theme .button-img {
+    filter: invert(1);
+}
+
+body.dark-theme .card.bg-light {
+    background-color: #1e1e1e !important;
+    border-color: #2f2f2f;
+    color: #e6e6e6;
+}
+
+body.dark-theme .card.bg-light li strong {
+    color: #f1f1f1;
+}
+
+body.dark-theme #selected-product-input {
+    background-color: #2a2a2a;
+    color: #e6e6e6;
+    border: 1px solid #3a3a3a;
+    border-radius: 8px;
+    padding: 6px 10px;
+    width: 100%;
+}
+
+body.dark-theme #selected-product-input:focus {
+    background-color: #2a2a2a;
+    color: #e6e6e6;
+    border-color: #ffd500;
+    outline: none;
+    box-shadow: 0 0 0 0.25rem rgba(255, 213, 0, 0.25);
+}
+
+#btn-night-shift-place {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+}
+
+#btn-night-shift-place button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+body,
+.card,
+.modal-content,
+dialog.order-dialog,
+section.bg-dark,
+.modal-footer,
+.btn,
+.form-control,
+.form-select,
+.border,
+.shadow-sm,
+.button-img,
+.text-black,
+.text-dark,
+.text-muted,
+.text-secondary,
+h1, h2, h3, h5, strong {
+    transition: background-color 1.35s ease,
+                color 1.35s ease,
+                border-color 1.35s ease,
+                box-shadow 1.35s ease,
+                filter 1.35s ease;
+}

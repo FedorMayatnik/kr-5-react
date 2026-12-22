@@ -1,13 +1,43 @@
 const { useState, useEffect } = React;
 
 function ThemeToggle() {
-   const toggleTheme = () => {
-    console.log("ОКак")
+  const getInitialTheme = () => {
+    const saved = localStorage.getItem('theme');
+    if (saved === 'dark' || saved === 'light') return saved;
+    return window.matchMedia('(prefers-color-scheme: dark)').matches
+      ? 'dark'
+      : 'light';
   };
 
+  const [theme, setTheme] = useState(getInitialTheme);
+
+  useEffect(() => {
+    if (theme === 'dark') {
+      document.body.classList.add('dark-theme');
+    } else {
+      document.body.classList.remove('dark-theme');
+    }
+    localStorage.setItem('theme', theme);
+  }, [theme]);
+
+  const toggleTheme = () => {
+    setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
+  };
+
+  const isDark = theme === 'dark';
+
   return (
-    <button className="btn btn-primary rounded-circle" onClick={toggleTheme}>
-      <img src="images/night.png" className="button-img" />
+    <button
+      className="btn btn-primary rounded-circle"
+      onClick={toggleTheme}
+      aria-label={isDark ? 'Включить светлую тему' : 'Включить тёмную тему'}
+      title={isDark ? 'Светлая тема' : 'Тёмная тема'}
+    >
+      <img
+        src={isDark ? 'images/night.png' : 'images/day.png'}
+        className="button-img"
+        alt={isDark ? 'Светлая тема' : 'Тёмная тема'}
+      />
     </button>
   );
 }
