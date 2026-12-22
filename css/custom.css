@@ -186,6 +186,33 @@ body.dark-theme #selected-product-input:focus {
     justify-content: center;
 }
 
+.cart-toast {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 1080;
+    min-width: 260px;
+    max-width: 340px;
+    padding: 14px 18px;
+    border-radius: 12px;
+    background-color: #198754;
+    color: #fff;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.25);
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    pointer-events: none;
+}
+
+.cart-toast.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+body.dark-theme .cart-toast {
+    background-color: #146c43;
+}
+
 body,
 .card,
 .modal-content,

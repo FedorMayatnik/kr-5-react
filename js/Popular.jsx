@@ -25,6 +25,8 @@ function Popular() {
       });
     }
     localStorage.setItem(CART_KEY, JSON.stringify(cart));
+
+    showCartToast(`«${product.title}» добавлен в корзину`);
   };
 
   const isFavorite = (id) => favorites.some((item) => item.id === id);

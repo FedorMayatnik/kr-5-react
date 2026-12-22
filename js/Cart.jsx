@@ -37,6 +37,29 @@ function Cart() {
     );
   };
 
+  const addToCart = (product) => {
+  setItems((prev) => {
+    const existing = prev.find((item) => item.id === product.id);
+    if (existing) {
+      return prev.map((item) =>
+        item.id === product.id ? { ...item, qty: (item.qty || 1) + 1 } : item
+      );
+    }
+    return [
+      ...prev,
+      {
+        id: product.id,
+        title: product.title,
+        price: product.price,
+        img: product.img,
+        qty: 1,
+      },
+    ];
+  });
+
+  showCartToast(`«${product.title}» добавлен в корзину`);
+};
+
   const removeItem = (id) => {
     setItems((prev) => prev.filter((item) => item.id !== id));
   };
@@ -138,7 +161,11 @@ function Cart() {
         </div>
       </div>
 
-      <ProductModal product={selected} onClose={() => setSelected(null)} />
+      <ProductModal
+        product={selected}
+        onClose={() => setSelected(null)}
+        onAddToCart={addToCart}
+        />
     </>
   );
 }

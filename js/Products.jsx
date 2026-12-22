@@ -190,3 +190,21 @@ function ProductModal({ product, onClose, isFavorite, onToggleFavorite, onAddToC
     </div>
   );
 }
+
+function showCartToast(text = 'Товар добавлен в корзину') {
+  let toast = document.getElementById('cart-toast');
+  if (!toast) {
+    toast = document.createElement('div');
+    toast.id = 'cart-toast';
+    toast.className = 'cart-toast';
+    document.body.appendChild(toast);
+  }
+
+  toast.textContent = text;
+  toast.classList.add('show');
+
+  clearTimeout(toast._timer);
+  toast._timer = setTimeout(() => {
+    toast.classList.remove('show');
+  }, 2500);
+}

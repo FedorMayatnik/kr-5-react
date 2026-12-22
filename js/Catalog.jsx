@@ -25,6 +25,8 @@ function Catalog() {
       });
     }
     localStorage.setItem(CART_KEY, JSON.stringify(cart));
+
+    showCartToast(`«${product.title}» добавлен в корзину`);
   };
 
   const toggleFavorite = (product) => {
