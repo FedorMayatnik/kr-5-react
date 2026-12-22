@@ -29,6 +29,26 @@ function Catalog() {
     showCartToast(`«${product.title}» добавлен в корзину`);
   };
 
+  const [compare, setCompare] = useState(() => {
+    try {
+        return JSON.parse(localStorage.getItem('compare') || '[]');
+    } catch {
+        return [];
+    }
+    });
+
+    useEffect(() => {
+    localStorage.setItem('compare', JSON.stringify(compare));
+    }, [compare]);
+
+    const isCompared = (id) => compare.includes(id);
+
+    const toggleCompare = (id) => {
+    setCompare((prev) =>
+        prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]
+    );
+    };
+
   const toggleFavorite = (product) => {
     setFavorites((prev) => {
       const exists = prev.some((item) => item.id === product.id);
@@ -52,7 +72,7 @@ function Catalog() {
     <>
       <section className="row">
         <section className="container mt-3 col-4">
-          <div className="card border shadow-sm rounded-4 sticky-top" style={{ top: '150px', zIndex: 1 }}>
+          <div className="card border shadow-sm rounded-4 sticky-top" style={{ top: '100px', zIndex: 1 }}>
             <h1 className="text-center">Фильтры</h1>
 
             <section className="mb-3">
@@ -124,6 +144,14 @@ function Catalog() {
                         >
                           {fav ? '♥' : '♡'}
                         </button>
+                        <button
+                            type="button"
+                            className={`btn ${isCompared(product.id) ? 'btn-info' : 'btn-outline-info'}`}
+                            onClick={() => toggleCompare(product.id)}
+                            title={isCompared(product.id) ? 'Убрать из сравнения' : 'Добавить к сравнению'}
+                            >
+                            ⇄
+                            </button>
                       </div>
                     </div>
                   </div>

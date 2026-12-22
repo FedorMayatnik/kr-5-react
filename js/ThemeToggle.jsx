@@ -42,5 +42,13 @@ function ThemeToggle() {
   );
 }
 
-const place = document.getElementById('btn-night-shift-place');
-ReactDOM.createRoot(place).render(<ThemeToggle />);
+function mountThemeToggle() {
+  const place = document.getElementById('btn-night-shift-place');
+  if (!place) {
+    requestAnimationFrame(mountThemeToggle);
+    return;
+  }
+  ReactDOM.createRoot(place).render(<ThemeToggle />);
+}
+
+mountThemeToggle();

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Сравнение товаров — Товар и точка</title>
+    <link rel="stylesheet" href="css/custom.css">
+    <link href="css/bootstrap/bootstrap.min.css" rel="stylesheet">
+    <script src="js/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js" defer></script>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script type="text/babel" src="js/ThemeToggle.jsx"></script>
+    <script type="text/babel" src="js/Products.jsx"></script>
+    <script type="text/babel" src="js/Compare.jsx"></script>
+    <script src="js/Layout.jsx" defer></script>
+</head>
+<body>
+    <main>
+        <div id="site-header" class="sticky-top"></div>
+
+        <div class="container my-5">
+            <h2 class="text-center mb-5 border-bottom pb-2">Сравнение товаров</h2>
+            <div id="compare-root"></div>
+        </div>
+    </main>
+
+    <footer>
+        <div id="site-footer"></div>
+        <a class="btn btn-primary scroll_button rounded-circle" href="#top">^</a>
+    </footer> 
+
+    <dialog class="order-dialog" id="order-dialog">
+        <h2 id="order-dialog-title" class="mb-3">Оформление заявки</h2>
+        <form class="order-form" id="order-form" action="#" method="post" novalidate>
+            <input id="selected-product-input" name="selected-product">
+            <div class="mb-3 mt-3">
+                <label for="order-name" class="form-label">Имя</label>
+                <input type="text" class="form-control" id="order-name" name="name" placeholder="Введите ваше имя" minlength="2" autocomplete="given-name" required>
+            </div>
+            <div class="mb-3">
+                <label for="order-email" class="form-label">E-mail</label>
+                <input type="email" class="form-control" id="order-email" name="email" placeholder="example@mail.ru" autocomplete="email" required>
+            </div>
+            <div class="mb-3">
+                <label for="order-phone" class="form-label">Телефон</label>
+                <input type="tel" class="form-control" id="order-phone" name="phone" inputmode="tel" placeholder="+7 (900) 000-00-00" pattern="^\+7 \(\d{3}\) \d{3}-\d{2}-\d{2}$" required>
+                <small class="text-muted">Формат: +7 (***) **-**-**</small>
+            </div>
+            <div class="mb-3">
+                <label for="order-date" class="form-label">Дата связи</label>
+                <input type="date" class="form-control" id="order-date" name="date">
+            </div>
+            <div class="mb-3">
+                <label for="order-topic" class="form-label">Тема заявки</label>
+                <select class="form-select" id="order-topic" name="topic" required>
+                    <option value="">Выберите тему</option>
+                    <option value="product">Заказ товара</option>
+                    <option value="consultation">Консультация</option>
+                    <option value="delivery">Доставка</option>
+                </select>
+            </div>
+            <div class="mb-3">
+                <label for="order-comment" class="form-label">Комментарий</label>
+                <textarea class="form-control" id="order-comment" name="comment" rows="4" placeholder="Укажите дополнительную информацию"></textarea>
+            </div>
+            <div class="form-check mb-4">
+                <input class="form-check-input" type="checkbox" id="order-agreement" name="agreement" required>
+                <label class="form-check-label" for="order-agreement">Я согласен на обработку данных</label>
+            </div>
+            <div class="d-flex gap-2 justify-content-end">
+                <button type="button" class="btn btn-outline-secondary" id="close-order-dialog">Закрыть</button>
+                <button type="submit" class="btn btn-primary">Отправить заявку</button>
+            </div>
+        </form>
+        <div id="success-message" class="mt-3" hidden>
+            <div class="alert alert-success text-center shadow" role="alert">
+                <h4 class="alert-heading">Успешно!</h4>
+                <p class="mb-0">Форма успешно отправлена!</p>
+            </div>
+        </div>
+    </dialog>
+</body>
+</html>

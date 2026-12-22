@@ -29,6 +29,26 @@ function Popular() {
     showCartToast(`«${product.title}» добавлен в корзину`);
   };
 
+    const [compare, setCompare] = useState(() => {
+    try {
+        return JSON.parse(localStorage.getItem('compare') || '[]');
+    } catch {
+        return [];
+    }
+    });
+
+    useEffect(() => {
+    localStorage.setItem('compare', JSON.stringify(compare));
+    }, [compare]);
+
+    const isCompared = (id) => compare.includes(id);
+
+    const toggleCompare = (id) => {
+    setCompare((prev) =>
+        prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]
+    );
+    };
+
   const isFavorite = (id) => favorites.some((item) => item.id === id);
 
   const toggleFavorite = (product) => {
@@ -81,6 +101,14 @@ function Popular() {
                       title={fav ? 'Убрать из избранного' : 'Добавить в избранное'}
                     >
                       {fav ? '♥' : '♡'}
+                    </button>
+                    <button
+                    type="button"
+                    className={`btn ${isCompared(product.id) ? 'btn-info' : 'btn-outline-info'}`}
+                    onClick={() => toggleCompare(product.id)}
+                    title={isCompared(product.id) ? 'Убрать из сравнения' : 'Добавить к сравнению'}
+                    >
+                    ⇄
                     </button>
                   </div>
                 </div>
